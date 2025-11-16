@@ -101,4 +101,4 @@ If you'd like to contribute improvements, performance scenarios, additional test
 
 ## 💬 About the Author
 
-Created by **Angel-125** — aerospace modder, performance fanatic, and purveyor of shiny duct tape.
+Created by **mgb125 (Discord)** — aerospace modder, performance fanatic, and purveyor of shiny duct tape.
