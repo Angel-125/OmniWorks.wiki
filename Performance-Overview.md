@@ -76,7 +76,7 @@ scenario is easy to identify.
 The performance suite currently includes (see [[Performance-Test-Suite]] for details):
 
 1. Baseline broker tick cost with synthetic “average” converters.
-2. Reference Pathfinder base (5 Haciendas, 4 Casas).
+2. Reference base (5 factories, 4 habs).
 3. Reference base with **maximum fan‑in/fan‑out** per converter.
 4. Reference base with **slowest‑throughput** converters.
 5. Worst‑case per‑converter enumeration cost (64 inputs / 64 outputs).

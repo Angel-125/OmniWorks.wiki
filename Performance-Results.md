@@ -20,7 +20,7 @@ All measurements follow the shared methodology outlined in [[Performance-Overvie
 | #  | Scenario                                         | Converters | Notes                                      | Budget (ms/tick) |
 |----|--------------------------------------------------|-----------:|--------------------------------------------|------------------:|
 | 1  | Baseline synthetic “average” converters          |  ~O(10–50) | Typical fan‑in/fan‑out                     | 0.05             |
-| 2  | Pathfinder reference base                        |        38  | 5 Haciendas + 4 Casas                      | 0.03             |
+| 2  | Reference base                                   |        38  | 5 factories + 4 habs                       | 0.03             |
 | 3  | Reference base, max fan‑in/fan‑out               |        38  | Worst case per converter I/O               | 0.04             |
 | 4  | Reference base, slowest throughput               |        38  | Small per‑second flows                     | 0.03             |
 | 5  | Worst‑case 64 in / 64 out per converter          |   small N  | Stress inner loops                          | 0.05             |
@@ -41,7 +41,7 @@ exceeds the defined budget.
 
 From the test suite:
 
-- Typical bases (e.g. a 38‑converter Pathfinder layout) are **far below** their
+- Typical bases (e.g. a 38‑converter layout) are **far below** their
   budgets (on the development machine, in the low microseconds per tick).
 - Even the intentionally pathological scenarios (64‑in/64‑out, many distinct
   resources, full ledger refresh every tick) stay under their budgets.

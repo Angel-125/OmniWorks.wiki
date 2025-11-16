@@ -15,7 +15,7 @@ All tests follow the **measurement methodology** described in [[Performance-Over
 
 Measure the average cost of a single broker tick when all converters have
 “average” behavior: modest fan‑in/fan‑out and steady throughput, representative
-of typical Pathfinder/OmniWorks converter data.
+of typical converter data.
 
 ### Scenario
 
@@ -31,22 +31,22 @@ This budget is roughly 10× the observed baseline on the development machine.
 
 ---
 
-## Test 2 – Reference Pathfinder Base (5 Haciendas, 4 Casas)
+## Test 2 – Reference Base (5 factories, 4 habs)
 
-**Test name:** `Broker_Performance_PathfinderReferenceBase_IsUnderBudget`
+**Test name:** `Broker_Performance_ReferenceBase_IsUnderBudget`
 
 ### Purpose
 
 Validate performance using a **realistic reference layout**:
 
-- 5 Hacienda parts
-- 4 Casa parts
+- 5 factory parts
+- 4 hab parts
 - Each with representative converter counts, for a total of 38 converters.
 
 ### Scenario
 
 - Creates synthetic converter contexts mirroring the counts above.
-- Connects them through shared resources, similar to a real Pathfinder base.
+- Connects them through shared resources, similar to a real base.
 
 ### Budget
 
@@ -58,7 +58,7 @@ This test ensures that a “normal” modded base is well within budget.
 
 ## Test 3 – Reference Base with Max Fan‑In/Fan‑Out Converters
 
-**Test name:** `Broker_Performance_PathfinderReferenceBase_MaxFanInFanOut_IsUnderBudget`
+**Test name:** `Broker_Performance_ReferenceBase_MaxFanInFanOut_IsUnderBudget`
 
 ### Purpose
 
@@ -67,11 +67,11 @@ Stress the broker’s per‑converter enumeration by constructing converters tha
 - Consume many different resources (fan‑in).
 - Produce many different resources (fan‑out).
 
-All within the reference Pathfinder base topology.
+All within the reference base topology.
 
 ### Scenario
 
-- Same 5 Haciendas + 4 Casas layout (38 converters total).
+- Same 5 factories + 4 habs layout (38 converters total).
 - Converters are configured to touch the maximum number of input and output
   resources seen in real data.
 
@@ -83,17 +83,17 @@ All within the reference Pathfinder base topology.
 
 ## Test 4 – Reference Base with Slowest‑Throughput Converters
 
-**Test name:** `Broker_Performance_PathfinderReferenceBase_SlowestThroughput_IsUnderBudget`
+**Test name:** `Broker_Performance_ReferenceBase_SlowestThroughput_IsUnderBudget`
 
 ### Purpose
 
 Emulate converters with the **slowest overall throughput** observed in real
-Pathfinder data, to ensure that low flow rates do not trigger pathological
+game data, to ensure that low flow rates do not trigger pathological
 behavior.
 
 ### Scenario
 
-- Again uses the 5 Haciendas + 4 Casas reference layout.
+- Again uses the 5 factoires + 4 habs reference layout.
 - Configures converters with very small per‑second rates, driving scenarios
   where consumers’ requests may only be partially satisfied.
 
