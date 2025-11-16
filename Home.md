@@ -61,9 +61,9 @@ A full test suite validates:
 - Determinism  
 - Performance guarantees  
 
-📄 **Read the full OmniWorks.Tests performance readme:**  
-https://github.com/Angel-125/OmniWorks/blob/main/Source/OmniWorks/OmniWorks.Tests/Readme.md
-
+📄 **Read the full OmniWorks.Tests performance and readme:**  
+[Readme](https://github.com/Angel-125/OmniWorks/blob/main/Source/OmniWorks/OmniWorks.Tests/Readme.md)
+[Performance](https://github.com/Angel-125/OmniWorks/blob/main/Source/OmniWorks/OmniWorks.Tests/Performance.md)
 ---
 
 ## 📂 Documentation Index
